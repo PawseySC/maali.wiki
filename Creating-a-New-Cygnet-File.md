@@ -1,5 +1,3 @@
-== Creating a New IBS File ==
-
 What if we want to install GNU Parallel? First we need to create a new config file for it in <tt>$HOME/.ibs/$IVEC_OS/ibs_files/</tt>, called <tt>parallel.ibs</tt>. We can check it into CVS later:
 
     $ cd $HOME/.maali/sles11sp4/cygnet_files/
