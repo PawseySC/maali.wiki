@@ -50,14 +50,14 @@ So when we run it again:
     .. compiling pdsh 2.29 with gcc/4.3.4
     creating module in /pawsey/sles11sp4/modulefiles/tools/pdsh
 
-ibs will search for cygnet files in five places:
+maali will search for cygnet files in five places:
 * the user's home directory: <tt>$HOME/.maali/$MAALI_OS/cygnet_files/</tt>
-* the user's home directory: <tt>$HOME/.ibs/cygnet_files/</tt>
+* the user's home directory: <tt>$HOME/.maali/cygnet_files/</tt>
 * a system-wide locate defined by <tt>$MAALI_FILES</tt>
 * as part of the system-wide installation defined by <tt>$MAALI_DIR/cygnet_files</tt> (for version 1.0b7 on Zeus, this would be <tt>/pawsey/sles11sp4/tools/binary/maali/1.0b7/cygnet_files</tt>)
 * you current working directory
 
-The first match wins. In our example above, maali could not find an ibs file, so downloaded one from github and stored it in <tt>$HOME/.maali/$MAALI_OS/cygnet_files/</tt>:
+The first match wins. In our example above, maali could not find cygnet file, so downloaded one from github and stored it in <tt>$HOME/.maali/$MAALI_OS/cygnet_files/</tt>:
 
     $ cat $HOME/.maali/sles11sp4/cygnet_files/pdsh.cyg
 	##############################################################################
@@ -113,7 +113,7 @@ Look at the log files:
 	checking metadata... yes
 	checking build system type... x86_64-unknown-linux-gnu
 
-There is also a debug switch you can set on IBS to get **very** verbose output:
+There is also a debug switch you can set on maali to get **very** verbose output:
 
     $ maali -t pdsh -v 2.29 -c sles11sp4 -d
 	Searching for /home/maali/.maali/sles11sp4/cygnet_files/pdsh.cyg
