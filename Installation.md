@@ -59,10 +59,10 @@ So we can clone the repository and then install the software using
     Using ./maali.cyg for tool configuration information
     downloading the source code for maali 1.0b7
     building maali 1.0b7 with binary
-   .. check for build only modules
-   .. unpacking the source code for maali 1.0b7
-   .. compiling maali 1.0b7 with binary
-   creating module in /pawsey/sles11sp4/modulefiles/tools/maali
+    .. check for build only modules
+    .. unpacking the source code for maali 1.0b7
+    .. compiling maali 1.0b7 with binary
+     creating module in /pawsey/sles11sp4/modulefiles/tools/maali
    
 You will have to add the new modulefiles directory to your module path:
 
