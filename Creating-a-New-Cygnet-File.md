@@ -1,4 +1,4 @@
-What if we want to install GNU Parallel? First we need to create a new config file for it in <tt>$HOME/.ibs/$IVEC_OS/ibs_files/</tt>, called <tt>parallel.ibs</tt>. We can check it into CVS later:
+What if we want to install GNU Parallel? First we need to create a new config file for it in <tt>$HOME/.maali/sles11sp4/cygnet_files/</tt>, called <tt>parallel.cyg</tt>. We can check it into CVS later:
 
     $ cd $HOME/.maali/sles11sp4/cygnet_files/
 	$ vi parallel.cyg 
@@ -28,11 +28,9 @@ What if we want to install GNU Parallel? First we need to create a new config fi
 
 First we specify which compilers we want to build the tool with:
 
-<pre>
-IBS_TOOL_COMPILERS="$MAALI_DEFAULT_SYSTEM_GCC"
-</pre>
+    MAALI_TOOL_COMPILERS="$MAALI_DEFAULT_SYSTEM_GCC"
 
-This is a space separated list, so we could have <tt>IBS_TOOL_COMPILERS="gcc/4.8.5 intel/15.0.5"</tt> to compile with gcc and icc. The system will have a set of default compilers which software should be compiled with, contained in the <tt>MAALI_DEFAULT_COMPILERS</tt> environment variable. IBS will automatically detect intel and GNU compilers and fill <tt>MAALI_DEFAULT_GCC_COMPILERS</tt> and <tt>MAALI_DEFAULT_INTEL_COMPILERS</tt> with a subset of the <tt>IBS_DEFAULT_COMPILERS</tt> which match.
+This is a space separated list, so we could have <tt>MAALI_TOOL_COMPILERS="gcc/4.8.5 intel/15.0.5"</tt> to compile with gcc and icc. The system will have a set of default compilers which software should be compiled with, contained in the <tt>MAALI_DEFAULT_COMPILERS</tt> environment variable. maali will automatically detect intel and GNU compilers and fill <tt>MAALI_DEFAULT_GCC_COMPILERS</tt> and <tt>MAALI_DEFAULT_INTEL_COMPILERS</tt> with a subset of the <tt>MAALI_TOOL_COMPILERS</tt> which match.
 
 For example on Zeus:
 * <tt>MAALI_DEFAULT_COMPILERS</tt> is set to "gcc/4.8.5 intel/15.0.5"
