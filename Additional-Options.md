@@ -1,4 +1,4 @@
-== Restricting Access ==
+## Restricting Access
 
 You can use <tt>MAALI_MODULE_RESTRICT_GROUP</tt> to restrict who has access to the software. This should be set to a posix group which the installing username is a member of as it is only used for system builds.
 
@@ -18,7 +18,7 @@ If you override <tt>maali_build</tt>, <tt>maali_cmake_build</tt> or <tt>maali_py
 	  maali_run "chgrp -R $MAALI_MODULE_RESTRICT_GROUP $MAALI_INSTALL_DIR"
 	}
 
-== Creating Module files ==
+## Creating Module files
 
 All of the variables that let you set environment variables in module files start with <tt>MAALI_MODULE_SET_</tt> and should set the environment variable of everything that follows this:
 
@@ -56,7 +56,7 @@ There is an option on maali to **just** generate the module file. This is useful
 	creating module in /pawsey/sles11sp4/modulefiles/tools/parallel</pre>
 
 
-== Re-building with a specific compiler ==
+## Re-building with a specific compiler
 
 You can compile software with a specific compiler if you want to test whether a new compiler (or even compiler version) can support compiling the software. This is specified using the <tt>-r</tt> switch:
 
