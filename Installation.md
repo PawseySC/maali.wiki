@@ -66,8 +66,8 @@ So we can clone the repository and then install the software using
    
 You will have to add the new modulefiles directory to your module path:
 
-    maali@z100:~/maali> module use /pawsey/sles11sp4/modulefiles/tools
-    maali@z100:~/maali> module display maali/1.0b7
+    $ module use /pawsey/sles11sp4/modulefiles/tools
+    $ module display maali/1.0b7
     -------------------------------------------------------------------
     /pawsey/sles11sp4/modulefiles/tools/maali/1.0b7:
     
