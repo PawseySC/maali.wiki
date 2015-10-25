@@ -8,7 +8,7 @@ The iVEC Build System is currently used to manage system-wide software installat
 
 # Documentation
 
-* Installation
+* [[Installation]]
 * Building Software
 * Creating a New Cygnet File
 * Advanced Options
