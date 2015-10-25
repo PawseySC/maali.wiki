@@ -113,7 +113,7 @@ Look at the log files:
 	checking metadata... yes
 	checking build system type... x86_64-unknown-linux-gnu
 
-There is also a debug switch you can set on IBS to get '''very''' verbose output:
+There is also a debug switch you can set on IBS to get **very** verbose output:
 
     $ maali -t pdsh -v 2.29 -c sles11sp4 -d
 	Searching for /home/maali/.maali/sles11sp4/cygnet_files/pdsh.cyg
