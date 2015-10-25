@@ -12,5 +12,5 @@ The iVEC Build System is currently used to manage system-wide software installat
 * [[Building Software]]
 * [[Creating a New Cygnet File]]
 * [[Advanced Options]]
-* Additional Options
+* [[Additional Options]]
 * Maali Variables
