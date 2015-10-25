@@ -41,14 +41,14 @@ Maali uses <tt>MAALI_ROOT</tt> to determine where software should be downloaded 
 
 These can all be overriden using a configuration file. To install maali system wide on our Zeus cluster we create a configuration file:
 
-$ mkdir $HOME/.maali
-$ cat <<EOF >$HOME/.maali/sles11sp4.config
-> MAALI_ROOT="/pawsey/\$MAALI_OS"
-> MAALI_BUILD_DIR="\$MAALI_ROOT/build"
-> MAALI_MODULE_DIR="\$MAALI_ROOT/modulefiles"
-> MAALI_SRC="\$MAALI_ROOT/src"
-> MAALI_SYSTEM_BUILD="YES"
-> EOF
+    $ mkdir $HOME/.maali
+     $ cat <<EOF >$HOME/.maali/sles11sp4.config
+     > MAALI_ROOT="/pawsey/\$MAALI_OS"
+     > MAALI_BUILD_DIR="\$MAALI_ROOT/build"
+     > MAALI_MODULE_DIR="\$MAALI_ROOT/modulefiles"
+     > MAALI_SRC="\$MAALI_ROOT/src"
+     > MAALI_SYSTEM_BUILD="YES"
+     > EOF
 
 We have override the <tt>MAALI_ROOT</tt>, <tt>MAALI_SRC</tt>, <tt>MAALI_BUILD_DIR</tt> and <tt>MAALI_MODULE_DIR</tt> variables.
 
