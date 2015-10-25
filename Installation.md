@@ -1,5 +1,3 @@
-= Installation =
-
 To get started you need to clone the maali git repository
 
     $ git clone https://github.com/Pawseyops/maali
@@ -197,8 +195,3 @@ and Intel MKL:
 	prepend-path     OMP_NUM_THREADS 1 
 	prepend-path     PATH /pawsey/intel/15.0.5/mkl/tools 
 	-------------------------------------------------------------------
-
-
-----
-
-Back to [[Home|wiki]]
